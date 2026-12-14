@@ -1,7 +1,7 @@
 defmodule ShotTx.MixProject do
   use Mix.Project
 
-  @version "0.1.5"
+  @version "0.1.6"
   @source_url "https://github.com/jcschuster/ShotTx"
 
   def project do
@@ -137,7 +137,7 @@ defmodule ShotTx.MixProject do
       # Data structures and semantics for HOL objects
       {:shot_ds, "~> 1.3.1"},
       # Unification algorithm
-      {:shot_un, "~> 0.2.1"},
+      {:shot_un, "~> 0.2.3"},
       # NCPO Term Ordering
       {:shot_to, "~> 0.2.0"},
       # Isabelle client — powers `ShotTx.Prover.ModelAgent.Backend.Nitpick`.
